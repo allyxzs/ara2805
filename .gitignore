@@ -1,0 +1,22 @@
+# Local-first ARA 2805 Historian workspace
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+node_modules/
+coverage/
+dist/
+build/
+.cache/
+.tmp/
+*.tmp
+*.swp
+*~
+.idea/
+.vscode/
+# Exported notes and local research drafts
+notes/
+exports/
+*.local.md
